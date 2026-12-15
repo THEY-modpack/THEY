@@ -7,4 +7,3 @@
 --enable-native-access=ALL-UNNAMED
 --add-opens=java.base/java.lang=ALL-UNNAMED
 --add-opens=java.base/sun.nio.ch=ALL-UNNAMED
--Dlog4j.configurationFile=config/log4j2.xml
